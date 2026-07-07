@@ -1,0 +1,52 @@
+{
+  "definition": "rho_t = |Delta_t ∩ {b_(t-1), b_t}| / |Delta_t|; Delta_t = (S_t sym-diff S_(t-1)) ∩ P (P = 前後兩期都 active);rho_bar = 全 epoch 平均 (零 churn 計 0)",
+  "high_density_6_4": {
+    "A0": 1014,
+    "epochs": 4999,
+    "churn_positive_share": 0.8422,
+    "rho_bar_all_epochs": 0.4628,
+    "rho_bar_churn_epochs": 0.5495,
+    "rho_bar_all_epochs_raw_delta": 0.4477,
+    "rho_bar_churn_epochs_raw_delta": 0.5271,
+    "mean_churn_size_when_positive": 2.5,
+    "numerator_hit_share_ge1": 0.8385,
+    "numerator_hit_share_eq2": 0.448
+  },
+  "office_6_5": {
+    "n_runs": 20,
+    "per_run_mean_std": {
+      "churn_positive_share": {
+        "mean": 0.98,
+        "std": 0.0029
+      },
+      "rho_bar_all_epochs": {
+        "mean": 0.064,
+        "std": 0.0018
+      },
+      "rho_bar_churn_epochs": {
+        "mean": 0.0653,
+        "std": 0.0017
+      },
+      "rho_bar_all_epochs_raw_delta": {
+        "mean": 0.0631,
+        "std": 0.0016
+      },
+      "rho_bar_churn_epochs_raw_delta": {
+        "mean": 0.0635,
+        "std": 0.0016
+      },
+      "mean_churn_size_when_positive": {
+        "mean": 17.0039,
+        "std": 0.4231
+      },
+      "numerator_hit_share_ge1": {
+        "mean": 0.7752,
+        "std": 0.0072
+      },
+      "numerator_hit_share_eq2": {
+        "mean": 0.296,
+        "std": 0.0087
+      }
+    }
+  }
+}

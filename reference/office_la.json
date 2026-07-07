@@ -1,0 +1,48 @@
+{
+  "budget_events": 2,
+  "anchor_ms": 35.8,
+  "results": {
+    "Greedy": {
+      "chi_mean": {
+        "mean": 16.6652,
+        "std": 0.4047
+      },
+      "u_loss_vs_greedy_pct": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "util_mean": {
+        "mean": 0.9909,
+        "std": 0.0011
+      }
+    },
+    "TOA-S": {
+      "chi_mean": {
+        "mean": 15.6263,
+        "std": 0.4014
+      },
+      "u_loss_vs_greedy_pct": {
+        "mean": 0.0049,
+        "std": 0.0002
+      },
+      "util_mean": {
+        "mean": 0.9909,
+        "std": 0.0011
+      }
+    },
+    "LA100": {
+      "chi_mean": {
+        "mean": 1.5207,
+        "std": 0.0081
+      },
+      "u_loss_vs_greedy_pct": {
+        "mean": 3.1294,
+        "std": 0.2185
+      },
+      "util_mean": {
+        "mean": 0.9908,
+        "std": 0.0011
+      }
+    }
+  }
+}

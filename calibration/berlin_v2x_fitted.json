@@ -1,0 +1,121 @@
+{
+  "dataset": "Berlin V2X (Hernangomez et al., VTC2023-Spring; Fraunhofer HHI), cellular_dataframe.parquet",
+  "n_rows": 207434,
+  "n_series": 58,
+  "n_chunks": 64,
+  "sampling_s": 1.0,
+  "normalization": "RSRP mapped to [0,1] over 3GPP reporting range [-140,-44] dBm (span 96 dB)",
+  "rsrp_fit_by_window": {
+    "11": {
+      "sigma_resid": {
+        "p25/p50/p75": [
+          0.0178,
+          0.0196,
+          0.0212
+        ]
+      },
+      "rho": {
+        "p25/p50/p75": [
+          0.4352,
+          0.5182,
+          0.5842
+        ]
+      },
+      "sigma_innov": {
+        "p25/p50/p75": [
+          0.0153,
+          0.0167,
+          0.0185
+        ]
+      }
+    },
+    "31": {
+      "sigma_resid": {
+        "p25/p50/p75": [
+          0.0299,
+          0.0327,
+          0.0354
+        ]
+      },
+      "rho": {
+        "p25/p50/p75": [
+          0.7801,
+          0.8045,
+          0.8199
+        ]
+      },
+      "sigma_innov": {
+        "p25/p50/p75": [
+          0.0183,
+          0.0196,
+          0.0219
+        ]
+      }
+    },
+    "61": {
+      "sigma_resid": {
+        "p25/p50/p75": [
+          0.0412,
+          0.0446,
+          0.0479
+        ]
+      },
+      "rho": {
+        "p25/p50/p75": [
+          0.8758,
+          0.8898,
+          0.9
+        ]
+      },
+      "sigma_innov": {
+        "p25/p50/p75": [
+          0.0192,
+          0.0207,
+          0.0227
+        ]
+      }
+    }
+  },
+  "raw_lag1_autocorr_p25/p50/p75": [
+    0.9777,
+    0.9829,
+    0.9856
+  ],
+  "handover": {
+    "events_per_min_p25/p50/p75": [
+      1.0944,
+      1.3337,
+      1.4769
+    ],
+    "inter_arrival_s_p25/p50/p75": [
+      7.0,
+      23.0,
+      63.0
+    ],
+    "n_events": 4133
+  },
+  "rtt_ms_unloaded": {
+    "p50": 35.8,
+    "p90": 50.6,
+    "p95": 57.0,
+    "p99": 79.9,
+    "n": 72577
+  },
+  "sim_values_for_comparison": {
+    "6.5 office": {
+      "rho": 0.9,
+      "sigma_innov": 0.01,
+      "sigma_stat": 0.023
+    },
+    "6.4 high-density": {
+      "rho": 0.95,
+      "sigma_innov": 0.02,
+      "sigma_stat": 0.064
+    },
+    "6.2 eps-sweep": {
+      "rho": 0.0,
+      "sigma_innov": 0.05,
+      "sigma_stat": 0.05
+    }
+  }
+}
